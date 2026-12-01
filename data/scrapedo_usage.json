@@ -66,5 +66,13 @@
     },
     "remaining": 884,
     "requests": 160
+  },
+  "2026-12": {
+    "credits": 6,
+    "days": {
+      "2026-12-01": 6
+    },
+    "remaining": 878,
+    "requests": 6
   }
 }
