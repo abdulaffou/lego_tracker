@@ -113223,3 +113223,7 @@ date,shop,set_number,price,mrp,in_stock,url,source,suspect
 2026-12-11,toycra,76332,2999.00,2999.00,true,https://toycra.com/products/lego-76332-super-heroes-dc-the-batman-batmobile-330-pieces,feed,false
 2026-12-11,official,11023,899.00,,true,https://lego.mybrickhouse.com/products/classic-green-baseplate-11023-building-kit-for-kids-1-piece,feed,false
 2026-12-11,toycra,11023,899.00,999.00,true,https://toycra.com/products/lego-11023-classic-green-baseplate,feed,false
+2026-12-12,amazon,11371,24744.00,24999.00,true,https://www.amazon.in/dp/B06VZ3Y8P2,page,true
+2026-12-12,amazon,10350,18374.00,24499.00,true,https://www.amazon.in/dp/B01N5B2LYH,page,false
+2026-12-12,amazon,42172,37079.00,41199.00,true,https://www.amazon.in/dp/B0CWH3TBGB,page,false
+2026-12-12,amazon,11389,11999.00,,true,https://www.amazon.in/dp/B0GQT31L1G,page,false
