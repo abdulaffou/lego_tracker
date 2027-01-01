@@ -1,0 +1,7 @@
+date,shop,set_number,price,mrp,in_stock,url,source,suspect
+2027-01-01,amazon,11389,11999.00,,true,https://www.amazon.in/dp/B0GQT31L1G,page,false
+2027-01-01,amazon,10350,18092.00,24499.00,true,https://www.amazon.in/dp/B01N5B2LYH,page,false
+2027-01-01,amazon,42172,32370.00,41199.00,true,https://www.amazon.in/dp/B0CWH3TBGB,page,false
+2027-01-01,amazon,76269,44099.00,53999.00,true,https://www.amazon.in/dp/B0CN78FNTY,page,false
+2027-01-01,amazon,10316,42937.00,50399.00,true,https://www.amazon.in/dp/B0BVMZ5NT5,page,false
+2027-01-01,amazon,11371,24752.00,24999.00,true,https://www.amazon.in/dp/B06VZ3Y8P2,page,true
