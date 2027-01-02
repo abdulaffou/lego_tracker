@@ -105,11 +105,12 @@
     "requests": 148
   },
   "2027-01": {
-    "credits": 5,
+    "credits": 11,
     "days": {
-      "2027-01-01": 5
+      "2027-01-01": 5,
+      "2027-01-02": 6
     },
-    "remaining": 877,
-    "requests": 5
+    "remaining": 871,
+    "requests": 11
   }
 }
